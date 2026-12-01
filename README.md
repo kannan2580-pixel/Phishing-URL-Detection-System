@@ -106,7 +106,7 @@ python -m pytest tests/
 
 ## 📄 Generating Final PDF Report
 
-To re-generate the academic PDF report:
+To re generate the academic PDF report:
 ```bash
 python generate_pdf.py
 ```
